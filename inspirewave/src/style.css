@@ -1,0 +1,45 @@
+body {
+  padding-top: 70px;
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar,
+footer {
+  background: #4b2c82;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4b2c82, #b08d57);
+  padding: 120px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card h5 {
+  color: #4b2c82;
+}
+
+.contact-section {
+  background-color: #f8f9fa;
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.contact-card a {
+  color: #4b2c82;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
